@@ -8,3 +8,8 @@ print("Employee name:",name);
 print("Total number of days he come :",N_attended);
 print("Total number of working days:",working_days);
 print("Parcentage:",parcentage);
+
+if(parcentage>=75):
+    print("attendence is maximun");
+else:
+    print("attendence is minimum");
